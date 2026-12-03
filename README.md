@@ -6,6 +6,8 @@
 
 One line: the last words of a phone battery at 1%, spoken to its owner before the screen goes dark.
 
+Referral: https://make.fun/r/xk7vph3j
+
 ## Run it
 
 ```sh
